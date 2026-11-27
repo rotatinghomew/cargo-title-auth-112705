@@ -5,6 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = {'representatives': ('ref', 'person', 'company', 'permits', 'zone'), 'originals': ('id', 'issuer', 'cargo', 'revision', 'previous', 'holder', 'issued_at'), 'bids': ('id', 'document', 'issuer', 'actor', 'offer_ref', 'action', 'content_ref', 'at'), 'carrier_receipts': ('id', 'request', 'issuer', 'document', 'cargo', 'fact', 'occurred', 'received'), 'pickup_intents': ('id', 'issuer', 'document', 'cargo', 'applicant', 'reservation', 'submitted')}
+RELATIONS = [('pickup_intents', ('issuer', 'document', 'cargo'), 'originals', ('issuer', 'id', 'cargo')), ('carrier_receipts', ('request', 'issuer', 'document', 'cargo'), 'pickup_intents', ('id', 'issuer', 'document', 'cargo')), ('bids', ('actor',), 'representatives', ('ref',))]
 
 
 class FixtureContract(unittest.TestCase):
@@ -21,6 +22,19 @@ class FixtureContract(unittest.TestCase):
                         self.assertIs(type(row[field]), int)
                     if "occurred" in row and "received" in row:
                         self.assertLessEqual(row["occurred"], row["received"])
+
+    def test_cross_source_references(self):
+        feeds = {
+            name: json.loads((ROOT / "feeds" / (name + ".json")).read_text())
+            for name in SCHEMA
+        }
+        for source, fields, target, target_fields in RELATIONS:
+            with self.subTest(source=source, target=target, link=fields):
+                keys = {tuple(row[key] for key in target_fields) for row in feeds[target]}
+                for row in feeds[source]:
+                    ref = tuple(row[key] for key in fields)
+                    if None not in ref:
+                        self.assertIn(ref, keys)
 
     def test_reference_from_service_directory(self):
         catalog = json.loads((ROOT / "feeds" / "index.json").read_text())
