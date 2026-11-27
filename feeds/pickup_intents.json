@@ -1,0 +1,20 @@
+[
+  {
+    "id": "take-6",
+    "issuer": "ship-a",
+    "document": "doc-1",
+    "cargo": "cargo-5",
+    "applicant": "r-a",
+    "reservation": "ride-1",
+    "submitted": 28
+  },
+  {
+    "id": "take-8",
+    "issuer": "ship-a",
+    "document": "doc-3",
+    "cargo": "cargo-7",
+    "applicant": "r-a",
+    "reservation": null,
+    "submitted": 23
+  }
+]

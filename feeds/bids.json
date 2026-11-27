@@ -1,0 +1,42 @@
+[
+  {
+    "id": "offer-9",
+    "document": "doc-1",
+    "issuer": "ship-a",
+    "actor": "r-a",
+    "offer_ref": null,
+    "action": "offer",
+    "content_ref": "hand-4",
+    "at": 20
+  },
+  {
+    "id": "accept-9",
+    "document": "doc-1",
+    "issuer": "ship-a",
+    "actor": "r-b",
+    "offer_ref": "offer-9",
+    "action": "accept",
+    "content_ref": "hand-4",
+    "at": 31
+  },
+  {
+    "id": "accept-7",
+    "document": "doc-1",
+    "issuer": "ship-a",
+    "actor": "r-c",
+    "offer_ref": "offer-9",
+    "action": "accept",
+    "content_ref": "hand-4",
+    "at": 29
+  },
+  {
+    "id": "ride-1",
+    "document": "doc-1",
+    "issuer": "ship-a",
+    "actor": "r-car",
+    "offer_ref": null,
+    "action": "reserve",
+    "content_ref": "slot-6",
+    "at": 18
+  }
+]

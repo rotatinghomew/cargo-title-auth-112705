@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cr-1",
+    "request": "take-6",
+    "issuer": "ship-a",
+    "document": "doc-1",
+    "cargo": "cargo-5",
+    "fact": "reserved",
+    "occurred": 19,
+    "received": 19
+  },
+  {
+    "id": "cr-2",
+    "request": "take-6",
+    "issuer": "ship-a",
+    "document": "doc-1",
+    "cargo": "cargo-5",
+    "fact": "locked",
+    "occurred": 30,
+    "received": 35
+  },
+  {
+    "id": "cr-3",
+    "request": "take-6",
+    "issuer": "ship-a",
+    "document": "doc-1",
+    "cargo": "cargo-5",
+    "fact": "delivered",
+    "occurred": 32,
+    "received": 48
+  },
+  {
+    "id": "cr-4",
+    "request": "take-8",
+    "issuer": "ship-a",
+    "document": "doc-3",
+    "cargo": "cargo-7",
+    "fact": "locked",
+    "occurred": 25,
+    "received": 27
+  },
+  {
+    "id": "cr-5",
+    "request": "take-8",
+    "issuer": "ship-a",
+    "document": "doc-3",
+    "cargo": "cargo-7",
+    "fact": "released",
+    "occurred": 33,
+    "received": 38
+  },
+  {
+    "id": "cr-6",
+    "request": "take-8",
+    "issuer": "ship-a",
+    "document": "doc-3",
+    "cargo": "cargo-7",
+    "fact": "reserved",
+    "occurred": 24,
+    "received": 42
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "time_origin": "2026-11-27T00:00:00Z",
+  "time_unit": "minute",
+  "sample_ref": "carrier_receipts/cr-3",
+  "sources": {
+    "representatives": "合作机构",
+    "originals": "承运签发处",
+    "bids": "机构办理台",
+    "carrier_receipts": "承运作业台",
+    "pickup_intents": "承运预约入口"
+  }
+}

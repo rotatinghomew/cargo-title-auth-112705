@@ -1,0 +1,37 @@
+[
+  {
+    "ref": "r-a",
+    "person": "p17",
+    "company": "harbor-buy",
+    "permits": "transfer,redeem",
+    "zone": "bay-4"
+  },
+  {
+    "ref": "r-b",
+    "person": "p25",
+    "company": "field-wholesale",
+    "permits": "accept,redeem",
+    "zone": "bay-4"
+  },
+  {
+    "ref": "r-c",
+    "person": "p25",
+    "company": "market-bank",
+    "permits": "accept",
+    "zone": "bay-4"
+  },
+  {
+    "ref": "r-car",
+    "person": "p31",
+    "company": "harbor-buy",
+    "permits": "reserve",
+    "zone": "bay-4"
+  },
+  {
+    "ref": "r-other",
+    "person": "p92",
+    "company": "river-supply",
+    "permits": "accept,redeem",
+    "zone": "bay-4"
+  }
+]

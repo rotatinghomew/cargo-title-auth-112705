@@ -1,0 +1,38 @@
+[
+  {
+    "id": "doc-1",
+    "issuer": "ship-a",
+    "cargo": "cargo-5",
+    "revision": 1,
+    "previous": null,
+    "holder": "harbor-buy",
+    "issued_at": 10
+  },
+  {
+    "id": "doc-2",
+    "issuer": "ship-a",
+    "cargo": "cargo-5",
+    "revision": 2,
+    "previous": "doc-1",
+    "holder": "field-wholesale",
+    "issued_at": 33
+  },
+  {
+    "id": "doc-1",
+    "issuer": "ship-b",
+    "cargo": "cargo-6",
+    "revision": 1,
+    "previous": null,
+    "holder": "river-supply",
+    "issued_at": 11
+  },
+  {
+    "id": "doc-3",
+    "issuer": "ship-a",
+    "cargo": "cargo-7",
+    "revision": 1,
+    "previous": null,
+    "holder": "harbor-buy",
+    "issued_at": 13
+  }
+]
