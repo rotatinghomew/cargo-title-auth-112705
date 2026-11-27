@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | `representatives.json` | 合作机构 | permits 是发起、承接或预约的机构授权，zone 是业务口岸。 |
 | `originals.json` | 承运签发处 | id 在 issuer 范围唯一，previous 指承运人开出的前一正本；签发时刻不同于接收时刻。 |
-| `bids.json` | 机构办理台 | offer_ref 对应交接意向号，content_ref 识别双方看到的交接内容。 |
+| `bids.json` | 机构办理台 | offer_ref 对应交接意向号，content_ref 识别双方看到的交接内容，requested_holder 指意向的接收机构。 |
 | `carrier_receipts.json` | 承运作业台 | fact 是承运人观察到的事实；文档号与签发方共同引用正本。 |
 | `pickup_intents.json` | 承运预约入口 | applicant 采用合作机构代表引用，reservation 可指预约或明示空。 |
 

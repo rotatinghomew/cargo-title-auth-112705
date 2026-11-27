@@ -4,7 +4,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SCHEMA = {'representatives': ('ref', 'person', 'company', 'permits', 'zone'), 'originals': ('id', 'issuer', 'cargo', 'revision', 'previous', 'holder', 'issued_at'), 'bids': ('id', 'document', 'issuer', 'actor', 'offer_ref', 'action', 'content_ref', 'at'), 'carrier_receipts': ('id', 'request', 'issuer', 'document', 'cargo', 'fact', 'occurred', 'received'), 'pickup_intents': ('id', 'issuer', 'document', 'cargo', 'applicant', 'reservation', 'submitted')}
+SCHEMA = {'representatives': ('ref', 'person', 'company', 'permits', 'zone'), 'originals': ('id', 'issuer', 'cargo', 'revision', 'previous', 'holder', 'issued_at'), 'bids': ('id', 'document', 'issuer', 'actor', 'requested_holder', 'offer_ref', 'action', 'content_ref', 'at'), 'carrier_receipts': ('id', 'request', 'issuer', 'document', 'cargo', 'fact', 'occurred', 'received'), 'pickup_intents': ('id', 'issuer', 'document', 'cargo', 'applicant', 'reservation', 'submitted')}
 RELATIONS = [('pickup_intents', ('issuer', 'document', 'cargo'), 'originals', ('issuer', 'id', 'cargo')), ('carrier_receipts', ('request', 'issuer', 'document', 'cargo'), 'pickup_intents', ('id', 'issuer', 'document', 'cargo')), ('bids', ('actor',), 'representatives', ('ref',))]
 
 
